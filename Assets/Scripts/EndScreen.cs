@@ -35,7 +35,7 @@ public class EndScreen : MonoBehaviour
 
         if (GameState.won)
         {
-            bool lastLevel = GameState.levelNumber == 3;
+            bool lastLevel = GameState.levelNumber == 4;
 
             if (lastLevel) winTitleText.text = "YOU WIN!";
             else winTitleText.text = "LEVEL COMPLETE!";
